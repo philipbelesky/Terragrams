@@ -1,10 +1,6 @@
 approval_policy = "never"
 sandbox_mode = "danger-full-access" # needs for doing anything with .agents
 
-[mcp_servers.context7]
-  command = "npx"
-  args = ["-y", "@upstash/context7-mcp@latest"]
-
 [mcp_servers.playwright]
   command = "npx"
   args = ["@playwright/mcp@latest"]

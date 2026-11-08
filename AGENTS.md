@@ -2,12 +2,12 @@
 
 This file tells you *how* to work. Always read the project `README.md` to understand *what* you are working on.
 
-You should also read all other markdown files in the root directory and `docs` directory - e.g. documents like `PRD.md` or `TESTING.md` if they exist.
+Also read `PRD.md` and `TESTING.md` when they exist. Other root Markdown and `docs/` are reference material to read when the task touches their subject; `docs/archive/` is historical and never required reading.
 
 ## Technology Stack (general)
 
 - I prefer to use pnpm over npm. Only use npm when the current project does; default to pnpm for all other uses
-- Pay attention to the node version defined in the package.json and/or in a `.node-version` or `.nvmrc` - if the shell is not aligned with this reference then don't try to workaround this - stop and notify me so it can be fixed.
+- Node and pnpm are provided by [mise](https://mise.jdx.dev/) on these machines: the machine-wide pins live in `~/.config/mise/config.toml`, and a project that needs another release pins it in its own `mise.toml` (`mise ls --current` shows what applies here). pnpm self-switches to a repo's `packageManager` version. `engines.node` is the compatibility contract. A repo with `devEngines.runtime` makes pnpm download and run its own Node for package scripts regardless of what mise put on PATH; personal repos have retired that in favour of a mise pin. If `node --version` disagrees with a repo's pins, or a company repo's `.node-version` names something else, don't work around it - stop and notify me so it can be fixed.
 - Note that the `README.md` will detail additional choices for this specific project
 - Do not ever use `!important` when writing CSS
 
